@@ -1,20 +1,20 @@
 {
-  "name": "Estuche",
-  "slug": "estuche",
-  "category": "Organización",
-  "description": "",
-  "price": 8.0,
-  "embroideredPrice": 9.0,
-  "priceLabel": "Consultar",
   "photos": [
     {
-      "image": "assets/products/estuche_burdeos_rosa.jpg",
-      "alt": "Estuche MEVA"
+      "alt": "",
+      "image": "/assets/uploads/img_0424.jpg"
     }
   ],
+  "price": 8,
   "available": true,
-  "chooseFabric": true,
+  "name": "Estuche",
+  "slug": "estuche",
+  "embroideredPrice": 9,
+  "priceLabel": "Consultar",
   "featured": false,
   "seasonal": false,
-  "order": 4
+  "order": 4,
+  "chooseFabric": true,
+  "description": "",
+  "category": "Organización"
 }
