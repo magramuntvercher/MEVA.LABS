@@ -1,20 +1,20 @@
 {
-  "name": "Cojín de Navidad",
-  "slug": "cojin-de-navidad",
-  "category": "Navidad",
-  "description": "",
-  "price": 8.0,
-  "embroideredPrice": 10.0,
-  "priceLabel": "Consultar",
   "photos": [
     {
-      "image": "assets/products/cojin_navidad_arbol.jpg",
-      "alt": "Cojín de Navidad MEVA"
+      "alt": "",
+      "image": "/assets/uploads/img_0437.jpg"
     }
   ],
+  "price": 8,
   "available": true,
-  "chooseFabric": true,
+  "name": "Cojín de Navidad",
+  "slug": "cojin-de-navidad",
+  "embroideredPrice": 10,
+  "priceLabel": "Consultar",
   "featured": false,
   "seasonal": true,
-  "order": 0
+  "order": 0,
+  "chooseFabric": true,
+  "description": "",
+  "category": "Navidad"
 }
