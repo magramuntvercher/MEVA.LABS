@@ -1,20 +1,20 @@
 {
-  "name": "Toalla de lactancia",
-  "slug": "toalla-de-lactancia",
-  "category": "Infantil",
-  "description": "",
-  "price": 5.0,
-  "embroideredPrice": 7.0,
-  "priceLabel": "Consultar",
   "photos": [
     {
-      "image": "assets/products/toalla_lactancia_jirafas.jpg",
-      "alt": "Toalla de lactancia"
+      "alt": "",
+      "image": "/assets/uploads/img_0444.jpg"
     }
   ],
+  "price": 5,
   "available": true,
-  "chooseFabric": true,
+  "name": "Toalla de lactancia",
+  "slug": "toalla-de-lactancia",
+  "embroideredPrice": 7,
+  "priceLabel": "Consultar",
   "featured": false,
   "seasonal": false,
-  "order": 1
+  "order": 1,
+  "chooseFabric": true,
+  "description": "",
+  "category": "Infantil"
 }
