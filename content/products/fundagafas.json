@@ -1,0 +1,21 @@
+{
+  "photos": [
+    {
+      "alt": "",
+      "image": "/assets/uploads/d259f41f-f77f-46d2-986f-cbce6d406979.jpg"
+    }
+  ],
+  "eventKey": "",
+  "price": 6,
+  "available": true,
+  "name": "Funda de gafas",
+  "slug": "fundagafas",
+  "embroideredPrice": 8,
+  "priceLabel": "Consultar",
+  "featured": false,
+  "seasonal": false,
+  "order": 0,
+  "chooseFabric": true,
+  "description": "",
+  "category": "Accesorios"
+}
