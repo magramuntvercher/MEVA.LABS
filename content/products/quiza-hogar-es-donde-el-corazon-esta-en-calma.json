@@ -1,20 +1,20 @@
 {
-  "name": "quizá hogar es donde el corazón está en calma",
-  "slug": "quiza-hogar-es-donde-el-corazon-esta-en-calma",
-  "category": "Cuadros bordados",
-  "description": "",
-  "price": null,
-  "embroideredPrice": null,
-  "priceLabel": "Consultar",
   "photos": [
     {
-      "image": "assets/products/cuadro_hogar_calma.jpg",
-      "alt": "Cuadro bordado: quizá hogar es donde el corazón está en calma"
+      "alt": "",
+      "image": "/assets/uploads/img_0436.jpg"
     }
   ],
+  "price": 10,
   "available": true,
-  "chooseFabric": false,
+  "name": "quizá hogar es donde el corazón está en calma",
+  "slug": "quiza-hogar-es-donde-el-corazon-esta-en-calma",
+  "embroideredPrice": 0,
+  "priceLabel": "Consultar",
   "featured": false,
   "seasonal": false,
-  "order": 0
+  "order": 0,
+  "chooseFabric": false,
+  "description": "Cuadro mediano. Personaliza tu frase.",
+  "category": "Cuadros bordados"
 }
