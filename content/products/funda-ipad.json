@@ -1,20 +1,20 @@
 {
-  "name": "Funda iPad",
-  "slug": "funda-ipad",
-  "category": "Organización",
-  "description": "",
-  "price": null,
-  "embroideredPrice": null,
-  "priceLabel": "Consultar",
   "photos": [
     {
-      "image": "assets/products/funda_ipad_verde_azul.jpg",
-      "alt": "Funda de iPad MEVA"
+      "alt": "",
+      "image": "/assets/uploads/img_0443.jpg"
     }
   ],
+  "price": 10,
   "available": true,
-  "chooseFabric": true,
+  "name": "Funda iPad",
+  "slug": "funda-ipad",
+  "embroideredPrice": 7,
+  "priceLabel": "Consultar",
   "featured": false,
   "seasonal": false,
-  "order": 8
+  "order": 8,
+  "chooseFabric": true,
+  "description": "",
+  "category": "Organización"
 }
