@@ -1,28 +1,28 @@
 {
-  "name": "Lanyard",
-  "slug": "lanyard",
-  "category": "Accesorios",
-  "description": "",
-  "price": 5.0,
-  "embroideredPrice": 6.0,
-  "priceLabel": "Consultar",
   "photos": [
     {
-      "image": "assets/products/lanyard_amarillo_personalizado.jpg",
-      "alt": "Lanyards MEVA"
+      "alt": "",
+      "image": "/assets/uploads/img_0438.jpg"
     },
     {
-      "image": "assets/products/lanyard_coral.jpg",
-      "alt": "Lanyards MEVA"
+      "alt": "",
+      "image": "/assets/uploads/img_0439.jpg"
     },
     {
-      "image": "assets/products/lanyard_burdeos.jpg",
-      "alt": "Lanyards MEVA"
+      "alt": "",
+      "image": "/assets/uploads/img_0440.jpg"
     }
   ],
+  "price": 5,
   "available": true,
-  "chooseFabric": true,
+  "name": "Lanyard",
+  "slug": "lanyard",
+  "embroideredPrice": 7,
+  "priceLabel": "Consultar",
   "featured": true,
   "seasonal": false,
-  "order": 1
+  "order": 1,
+  "chooseFabric": true,
+  "description": "",
+  "category": "Accesorios"
 }
