@@ -1,20 +1,20 @@
 {
-  "name": "Neceser simple (sin forro)",
-  "slug": "neceser-simple-sin-forro",
-  "category": "Organización",
-  "description": "",
-  "price": 6.0,
-  "embroideredPrice": 7.0,
-  "priceLabel": "Consultar",
   "photos": [
     {
-      "image": "assets/products/neceser_pequeno_manuela.jpg",
-      "alt": "Neceser pequeño MEVA"
+      "alt": "",
+      "image": "/assets/uploads/img_0425.jpg"
     }
   ],
+  "price": 6,
   "available": true,
-  "chooseFabric": true,
+  "name": "Neceser simple (sin forro)",
+  "slug": "neceser-simple-sin-forro",
+  "embroideredPrice": 3,
+  "priceLabel": "Consultar",
   "featured": false,
   "seasonal": false,
-  "order": 0
+  "order": 0,
+  "chooseFabric": true,
+  "description": "",
+  "category": "Organización"
 }
