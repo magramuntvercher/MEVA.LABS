@@ -1,20 +1,20 @@
 {
-  "name": "Bandana",
-  "slug": "bandana",
-  "category": "Infantil",
-  "description": "",
-  "price": null,
-  "embroideredPrice": null,
-  "priceLabel": "Consultar",
   "photos": [
     {
-      "image": "assets/products/bandana_jirafas.jpg",
-      "alt": "Bandana"
+      "alt": "",
+      "image": "/assets/uploads/img_0446.jpg"
     }
   ],
+  "price": 4,
   "available": true,
-  "chooseFabric": true,
+  "name": "Bandana",
+  "slug": "bandana",
+  "embroideredPrice": 6,
+  "priceLabel": "Consultar",
   "featured": false,
   "seasonal": false,
-  "order": 2
+  "order": 2,
+  "chooseFabric": true,
+  "description": "",
+  "category": "Infantil"
 }
