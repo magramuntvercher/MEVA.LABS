@@ -1,20 +1,20 @@
 {
-  "name": "Pack bebé",
-  "slug": "pack-bebe",
-  "category": "Packs",
-  "description": "",
-  "price": null,
-  "embroideredPrice": null,
-  "priceLabel": "según cantidad",
   "photos": [
     {
-      "image": "assets/products/pack_bebe_jirafas.jpg",
-      "alt": "Pack bebé MEVA"
+      "alt": "",
+      "image": "/assets/uploads/img_0449.jpg"
     }
   ],
+  "price": null,
   "available": true,
-  "chooseFabric": true,
+  "name": "Pack bebé",
+  "slug": "pack-bebe",
+  "embroideredPrice": null,
+  "priceLabel": "según cantidad",
   "featured": true,
-  "seasonal": true,
-  "order": 0
+  "seasonal": false,
+  "order": 0,
+  "chooseFabric": true,
+  "description": "Puedes elegir los productos del pack. Consultar.",
+  "category": "Packs"
 }
