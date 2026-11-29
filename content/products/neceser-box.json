@@ -1,28 +1,28 @@
 {
-  "name": "Neceser box",
-  "slug": "neceser-box",
-  "category": "Organización",
-  "description": "",
-  "price": 8.0,
-  "embroideredPrice": 9.0,
-  "priceLabel": "Consultar",
   "photos": [
     {
-      "image": "assets/products/neceser_box_ilustrado.jpg",
-      "alt": "Neceser box MEVA"
+      "alt": "",
+      "image": "/assets/uploads/img_0421.jpg"
     },
     {
-      "image": "assets/products/neceser_box_vichy_beige.jpg",
-      "alt": "Neceser box MEVA"
+      "alt": "",
+      "image": "/assets/uploads/img_0422.jpg"
     },
     {
-      "image": "assets/products/neceser_box_burdeos_rosa.jpg",
-      "alt": "Neceser box MEVA"
+      "alt": "",
+      "image": "/assets/uploads/img_0423.jpg"
     }
   ],
+  "price": 8,
   "available": true,
-  "chooseFabric": true,
+  "name": "Neceser box",
+  "slug": "neceser-box",
+  "embroideredPrice": 8,
+  "priceLabel": "Consultar",
   "featured": false,
   "seasonal": false,
-  "order": 2
+  "order": 2,
+  "chooseFabric": true,
+  "description": "",
+  "category": "Organización"
 }
