@@ -1,20 +1,20 @@
 {
-  "name": "amar con calma",
-  "slug": "amar-con-calma",
-  "category": "Cuadros bordados",
-  "description": "",
-  "price": null,
-  "embroideredPrice": null,
-  "priceLabel": "Consultar",
   "photos": [
     {
-      "image": "assets/products/cuadro_amar_con_calma.jpg",
-      "alt": "Cuadro bordado: amar con calma"
+      "alt": "",
+      "image": "/assets/uploads/img_0435.jpg"
     }
   ],
+  "price": 7,
   "available": true,
-  "chooseFabric": false,
+  "name": "amar con calma",
+  "slug": "amar-con-calma",
+  "embroideredPrice": null,
+  "priceLabel": "Consultar",
   "featured": false,
   "seasonal": false,
-  "order": 1
+  "order": 1,
+  "chooseFabric": true,
+  "description": "Cuadro pequeño (personaliza tu frase)",
+  "category": "Cuadros bordados"
 }
