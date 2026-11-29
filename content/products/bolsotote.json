@@ -1,0 +1,21 @@
+{
+  "photos": [
+    {
+      "alt": "",
+      "image": "/assets/uploads/5556435b-79f4-4ca4-9734-d1acf0ca44f4.jpg"
+    }
+  ],
+  "eventKey": "",
+  "price": 17,
+  "available": true,
+  "name": "Bolso Tote",
+  "slug": "bolsotote",
+  "embroideredPrice": 14,
+  "priceLabel": "Consultar",
+  "featured": false,
+  "seasonal": false,
+  "order": 0,
+  "chooseFabric": true,
+  "description": "",
+  "category": "Organización"
+}
