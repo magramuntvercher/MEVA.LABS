@@ -1,23 +1,15 @@
 {
   "photos": [
     {
-      "image": "assets/products/neceser_grande_floral.jpg",
-      "alt": "Neceser grande MEVA"
-    },
-    {
-      "image": "assets/products/neceser_grande_burdeos.jpg",
-      "alt": "Neceser grande MEVA"
-    },
-    {
       "alt": "",
-      "image": "/assets/uploads/20261108_180126.jpg"
+      "image": "/assets/uploads/img_0433.jpg"
     }
   ],
   "price": 7,
   "available": true,
-  "name": "Neceser",
+  "name": "Neceser sobre",
   "slug": "neceser",
-  "embroideredPrice": 8,
+  "embroideredPrice": 9,
   "priceLabel": "Consultar",
   "featured": true,
   "seasonal": false,
