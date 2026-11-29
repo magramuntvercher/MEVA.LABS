@@ -11,7 +11,7 @@
   "slug": "adorno-de-arbol",
   "embroideredPrice": null,
   "priceLabel": "Consultar",
-  "featured": false,
+  "featured": true,
   "seasonal": true,
   "order": 2,
   "chooseFabric": true,
