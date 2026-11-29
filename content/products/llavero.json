@@ -1,36 +1,36 @@
 {
-  "name": "Llavero",
-  "slug": "llavero",
-  "category": "Accesorios",
-  "description": "",
-  "price": 3.5,
-  "embroideredPrice": 4.5,
-  "priceLabel": "Consultar",
   "photos": [
     {
-      "image": "assets/products/llavero_amarillo_gris.jpg",
-      "alt": "Llaveros MEVA"
+      "alt": "",
+      "image": "/assets/uploads/img_0417.jpg"
     },
     {
-      "image": "assets/products/llavero_verde_inicial_P.jpg",
-      "alt": "Llaveros MEVA"
+      "alt": "",
+      "image": "/assets/uploads/img_0418.jpg"
     },
     {
-      "image": "assets/products/llavero_coral_gris.jpg",
-      "alt": "Llaveros MEVA"
+      "alt": "",
+      "image": "/assets/uploads/img_0416.jpg"
     },
     {
-      "image": "assets/products/llavero_burdeos.jpg",
-      "alt": "Llaveros MEVA"
+      "alt": "",
+      "image": "/assets/uploads/img_0419.jpg"
     },
     {
-      "image": "assets/products/llavero_burdeos_rosa.jpg",
-      "alt": "Llaveros MEVA"
+      "alt": "",
+      "image": "/assets/uploads/img_0420.jpg"
     }
   ],
+  "price": 3.5,
   "available": true,
-  "chooseFabric": true,
+  "name": "Llavero",
+  "slug": "llavero",
+  "embroideredPrice": 4.5,
+  "priceLabel": "Consultar",
   "featured": true,
   "seasonal": false,
-  "order": 0
+  "order": 0,
+  "chooseFabric": true,
+  "description": "",
+  "category": "Accesorios"
 }
