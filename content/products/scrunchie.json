@@ -1,40 +1,40 @@
 {
-  "name": "Scrunchie",
-  "slug": "scrunchie",
-  "category": "Accesorios",
-  "description": "",
-  "price": 3.5,
-  "embroideredPrice": null,
-  "priceLabel": "Consultar",
   "photos": [
     {
-      "image": "assets/products/scrunchie_coral.jpg",
-      "alt": "Scrunchies MEVA"
+      "alt": "",
+      "image": "/assets/uploads/img_0429.jpg"
     },
     {
-      "image": "assets/products/scrunchie_mostaza.jpg",
-      "alt": "Scrunchies MEVA"
+      "alt": "",
+      "image": "/assets/uploads/img_0427.jpg"
     },
     {
-      "image": "assets/products/scrunchie_floral_rojo.jpg",
-      "alt": "Scrunchies MEVA"
+      "alt": "",
+      "image": "/assets/uploads/img_0428.jpg"
     },
     {
-      "image": "assets/products/scrunchie_amarillo_gris.jpg",
-      "alt": "Scrunchies MEVA"
+      "alt": "",
+      "image": "/assets/uploads/img_0430.jpg"
     },
     {
-      "image": "assets/products/scrunchie_floral_azul.jpg",
-      "alt": "Scrunchies MEVA"
+      "alt": "",
+      "image": "/assets/uploads/img_0431.jpg"
     },
     {
-      "image": "assets/products/scrunchie_burdeos.jpg",
-      "alt": "Scrunchies MEVA"
+      "alt": "",
+      "image": "/assets/uploads/img_0432.jpg"
     }
   ],
+  "price": 3.5,
   "available": true,
-  "chooseFabric": true,
+  "name": "Scrunchie",
+  "slug": "scrunchie",
+  "embroideredPrice": null,
+  "priceLabel": "Consultar",
   "featured": false,
   "seasonal": false,
-  "order": 2
+  "order": 2,
+  "chooseFabric": true,
+  "description": "",
+  "category": "Accesorios"
 }
