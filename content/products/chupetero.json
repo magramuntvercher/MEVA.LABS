@@ -1,20 +1,20 @@
 {
-  "name": "Chupetero",
-  "slug": "chupetero",
-  "category": "Infantil",
-  "description": "",
-  "price": 5.0,
-  "embroideredPrice": null,
-  "priceLabel": "Consultar",
   "photos": [
     {
-      "image": "assets/products/chupetero_jirafas.jpg",
-      "alt": "Chupetero"
+      "alt": "",
+      "image": "/assets/uploads/img_0448.jpg"
     }
   ],
+  "price": 5,
   "available": true,
-  "chooseFabric": true,
+  "name": "Chupetero",
+  "slug": "chupetero",
+  "embroideredPrice": null,
+  "priceLabel": "Consultar",
   "featured": false,
   "seasonal": false,
-  "order": 3
+  "order": 3,
+  "chooseFabric": true,
+  "description": "",
+  "category": "Infantil"
 }
