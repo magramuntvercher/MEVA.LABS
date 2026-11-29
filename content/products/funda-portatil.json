@@ -1,28 +1,32 @@
 {
-  "name": "Funda portátil",
-  "slug": "funda-portatil",
-  "category": "Organización",
-  "description": "",
-  "price": 17.0,
-  "embroideredPrice": 19.0,
-  "priceLabel": "Consultar",
   "photos": [
     {
-      "image": "assets/products/funda_portatil_verde_azul.jpg",
-      "alt": "Fundas de ordenador MEVA"
+      "alt": "",
+      "image": "/assets/uploads/56412f56-b849-4014-96f9-e2b27903b4f3.jpg"
     },
     {
-      "image": "assets/products/funda_portatil_pana_eva.jpg",
-      "alt": "Fundas de ordenador MEVA"
+      "alt": "",
+      "image": "/assets/uploads/img_0415.jpg"
     },
     {
-      "image": "assets/products/funda_portatil_burdeos_rosa.jpg",
-      "alt": "Fundas de ordenador MEVA"
+      "alt": "",
+      "image": "/assets/uploads/dc8254fa-5b2d-478a-90c5-92a03b71d9f8.jpg"
+    },
+    {
+      "alt": "",
+      "image": "/assets/uploads/img_0442.jpg"
     }
   ],
+  "price": 17,
   "available": true,
-  "chooseFabric": true,
-  "featured": false,
+  "name": "Funda portátil",
+  "slug": "funda-portatil",
+  "embroideredPrice": 19,
+  "priceLabel": "Consultar",
+  "featured": true,
   "seasonal": false,
-  "order": 5
+  "order": 5,
+  "chooseFabric": true,
+  "description": "",
+  "category": "Organización"
 }
