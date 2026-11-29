@@ -1,15 +1,15 @@
 {
+  "photos": [],
+  "price": 8,
+  "available": true,
   "name": "Funda Kindle",
   "slug": "funda-kindle",
-  "category": "Organización",
-  "description": "",
-  "price": null,
-  "embroideredPrice": null,
+  "embroideredPrice": 10,
   "priceLabel": "Consultar",
-  "photos": [],
-  "available": true,
-  "chooseFabric": true,
   "featured": false,
   "seasonal": false,
-  "order": 7
+  "order": 7,
+  "chooseFabric": true,
+  "description": "",
+  "category": "Organización"
 }
