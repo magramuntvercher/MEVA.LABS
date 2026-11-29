@@ -1,0 +1,21 @@
+{
+  "photos": [
+    {
+      "alt": "",
+      "image": "/assets/uploads/6499bcb1-9c67-40d0-847a-3e26c1b0f1d8.jpg"
+    }
+  ],
+  "eventKey": "",
+  "price": 5,
+  "available": true,
+  "name": "Monedero simple",
+  "slug": "monederosimple",
+  "embroideredPrice": 7,
+  "priceLabel": "Consultar",
+  "featured": false,
+  "seasonal": false,
+  "order": 0,
+  "chooseFabric": true,
+  "description": "",
+  "category": "Accesorios"
+}
