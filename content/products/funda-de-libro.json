@@ -1,15 +1,15 @@
 {
+  "photos": [],
+  "price": 10,
+  "available": true,
   "name": "Funda de libro",
   "slug": "funda-de-libro",
-  "category": "Organización",
-  "description": "",
-  "price": null,
-  "embroideredPrice": null,
+  "embroideredPrice": 12,
   "priceLabel": "Consultar",
-  "photos": [],
-  "available": true,
-  "chooseFabric": true,
   "featured": false,
   "seasonal": false,
-  "order": 6
+  "order": 6,
+  "chooseFabric": true,
+  "description": "",
+  "category": "Organización"
 }
