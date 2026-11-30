@@ -1,6 +1,8 @@
 [build]
   command = "npm run build"
   publish = "dist"
+  # Decap drafts stay in GitHub until they are published to main.
+  ignore = 'case "$CONTEXT" in production) exit 1 ;; esac; case "$HEAD" in cms/*) exit 0 ;; esac; case "$BRANCH" in cms/*) exit 0 ;; esac; exit 1'
 [build.environment]
   NODE_VERSION = "22"
 [[redirects]]
