@@ -1,0 +1,27 @@
+#publish-editorial-group {
+  margin-top: 12px;
+}
+
+#publish-editorial-group button {
+  background: #176f83;
+  color: #fff;
+  border: 0;
+  border-radius: 4px;
+  padding: 8px 12px;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+#publish-editorial-group button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+#publish-editorial-group p {
+  margin: 8px 0 0;
+}
+
+#publish-editorial-group p:empty {
+  display: none;
+}
