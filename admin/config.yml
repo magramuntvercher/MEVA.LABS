@@ -7,7 +7,7 @@
   "locale": "es",
   "media_folder": "assets/uploads",
   "public_folder": "/assets/uploads",
-  "publish_mode": "simple",
+  "publish_mode": "editorial_workflow",
   "collections": [
     {
       "name": "products",
