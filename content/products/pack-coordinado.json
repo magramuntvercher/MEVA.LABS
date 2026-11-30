@@ -1,20 +1,15 @@
 {
-  "name": "Pack coordinado",
-  "slug": "pack-coordinado",
-  "category": "Packs",
-  "description": "Lanyard + scrunchie",
-  "price": null,
-  "embroideredPrice": null,
-  "priceLabel": "Consultar",
-  "photos": [
-    {
-      "image": "assets/pack-lanyard-scrunchie.jpg",
-      "alt": "Pack coordinado MEVA"
-    }
-  ],
+  "photos": [],
+  "price": 6.5,
   "available": true,
-  "chooseFabric": true,
+  "name": "Pack mini",
+  "slug": "pack-coordinado",
+  "embroideredPrice": 7.5,
+  "priceLabel": "Consultar",
   "featured": false,
   "seasonal": true,
-  "order": 1
+  "order": 1,
+  "chooseFabric": true,
+  "description": "Lanyard + scrunchie",
+  "category": "Packs"
 }

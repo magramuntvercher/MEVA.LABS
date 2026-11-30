@@ -5,7 +5,7 @@
       "image": "/assets/uploads/img_0449.jpg"
     }
   ],
-  "price": null,
+  "price": 16,
   "available": true,
   "name": "Pack bebé",
   "slug": "pack-bebe",
@@ -15,6 +15,6 @@
   "seasonal": false,
   "order": 0,
   "chooseFabric": true,
-  "description": "Puedes elegir los productos del pack. Consultar.",
+  "description": "Toalla de lactancia, chupetero, bandana y babero. Consultar en caso de quererlo bordado.",
   "category": "Packs"
 }
