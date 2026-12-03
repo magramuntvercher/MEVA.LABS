@@ -1,5 +1,22 @@
 {
-  "photos": [],
+  "photos": [
+    {
+      "alt": "",
+      "image": "/assets/uploads/20261202_210402.jpg"
+    },
+    {
+      "alt": "",
+      "image": "/assets/uploads/20261202_210419.jpg"
+    },
+    {
+      "alt": "",
+      "image": "/assets/uploads/20261202_210352.jpg"
+    },
+    {
+      "alt": "",
+      "image": "/assets/uploads/20261202_210432.jpg"
+    }
+  ],
   "price": 6.5,
   "available": true,
   "name": "Pack mini",
