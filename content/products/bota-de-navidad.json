@@ -1,15 +1,15 @@
 {
+  "photos": [],
+  "price": 8,
+  "available": true,
   "name": "Bota de Navidad",
   "slug": "bota-de-navidad",
-  "category": "Navidad",
-  "description": "",
-  "price": 8.0,
-  "embroideredPrice": 10.0,
+  "embroideredPrice": 10,
   "priceLabel": "Consultar",
-  "photos": [],
-  "available": true,
-  "chooseFabric": true,
   "featured": false,
   "seasonal": true,
-  "order": 1
+  "order": 2,
+  "chooseFabric": true,
+  "description": "",
+  "category": "Navidad"
 }

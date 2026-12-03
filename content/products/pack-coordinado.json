@@ -24,8 +24,8 @@
   "embroideredPrice": 7.5,
   "priceLabel": "Consultar",
   "featured": false,
-  "seasonal": true,
-  "order": 1,
+  "seasonal": false,
+  "order": 2,
   "chooseFabric": true,
   "description": "Lanyard + scrunchie",
   "category": "Packs"
