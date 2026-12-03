@@ -24,7 +24,7 @@
   "embroideredPrice": 7.5,
   "priceLabel": "Consultar",
   "featured": false,
-  "seasonal": true,
+  "seasonal": false,
   "order": 1,
   "chooseFabric": true,
   "description": "Lanyard + scrunchie",
